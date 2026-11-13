@@ -872,10 +872,10 @@ export default function Home() {
           <h2 className={`text-lg font-semibold mb-4 ${
             theme === 'light' ? 'text-gray-800' : 'text-gray-100'
           }`}>Berufsgruppe wählen</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
             <button
               onClick={() => changeMode('altenpflege')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'altenpflege'
                   ? 'bg-rose-600 text-white shadow-lg'
                   : theme === 'light'
@@ -887,7 +887,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('ambulant')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'ambulant'
                   ? 'bg-cyan-600 text-white shadow-lg'
                   : theme === 'light'
@@ -899,7 +899,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('arbeitserziehung')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'arbeitserziehung'
                   ? 'bg-orange-600 text-white shadow-lg'
                   : theme === 'light'
@@ -911,7 +911,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('cm_hep')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'cm_hep'
                   ? 'bg-teal-600 text-white shadow-lg'
                   : theme === 'light'
@@ -923,7 +923,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('ergotherapie')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'ergotherapie'
                   ? 'bg-violet-600 text-white shadow-lg'
                   : theme === 'light'
@@ -935,7 +935,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('ergo')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'ergo'
                   ? 'bg-fuchsia-600 text-white shadow-lg'
                   : theme === 'light'
@@ -947,7 +947,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('krankenpflege')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'krankenpflege'
                   ? 'bg-blue-600 text-white shadow-lg'
                   : theme === 'light'
@@ -959,7 +959,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('hep')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'hep'
                   ? 'bg-indigo-600 text-white shadow-lg'
                   : theme === 'light'
@@ -971,7 +971,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('heilpaedagogik')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'heilpaedagogik'
                   ? 'bg-lime-600 text-white shadow-lg'
                   : theme === 'light'
@@ -983,7 +983,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('logopaedie')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'logopaedie'
                   ? 'bg-amber-600 text-white shadow-lg'
                   : theme === 'light'
@@ -995,7 +995,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('physio')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'physio'
                   ? 'bg-sky-600 text-white shadow-lg'
                   : theme === 'light'
@@ -1007,7 +1007,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => changeMode('sozialpaedagogik')}
-              className={`flex-1 py-3 px-6 rounded-lg font-medium transition-all ${
+              className={`py-3 px-4 rounded-lg font-medium leading-tight transition-all break-words min-w-0 ${
                 mode === 'sozialpaedagogik'
                   ? 'bg-emerald-600 text-white shadow-lg'
                   : theme === 'light'
