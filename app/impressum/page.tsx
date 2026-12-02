@@ -40,10 +40,12 @@ export default function Impressum() {
 
           <div className="space-y-6 text-gray-700">
             <section>
-              <h2 className="text-xl font-semibold text-gray-900 mb-3">Angaben gemäß § 5 TMG</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-3">Angaben gemäß § 5 DDG</h2>
               <div className="mt-4 space-y-2">
                 <p><strong>Niklas Hornung</strong></p>
+                <p>Klausheider Weg 17</p>
                 <p>48531 Nordhorn</p>
+                <p>Deutschland</p>
               </div>
             </section>
 
@@ -55,17 +57,10 @@ export default function Impressum() {
             </section>
 
             <section>
-              <h2 className="text-xl font-semibold text-gray-900 mb-3">Umsatzsteuer-ID</h2>
-              <p>
-                Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG:<br />
-                <span className="text-gray-500">[Falls vorhanden: DE123456789]</span>
-              </p>
-            </section>
-
-            <section>
-              <h2 className="text-xl font-semibold text-gray-900 mb-3">Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-3">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
               <p>
                 Niklas Hornung<br />
+                Klausheider Weg 17<br />
                 48531 Nordhorn
               </p>
             </section>

@@ -92,6 +92,7 @@ export default function Datenschutz() {
               <h3 className="font-semibold text-gray-900 mt-4 mb-2">Hinweis zur verantwortlichen Stelle</h3>
               <p className="mt-4">
                 <strong>Niklas Hornung</strong><br />
+                Klausheider Weg 17<br />
                 48531 Nordhorn<br />
                 E-Mail: niklas.h112@gmail.com
               </p>
